@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Settings.cs" Link="Settings.cs" />
+    <Compile Include="..\..\Overlay.cs" Link="Overlay.cs" />
+    <Compile Include="..\..\FrameMetrics.cs" Link="FrameMetrics.cs" />
+    <Compile Include="..\..\CornerPlacement.cs" Link="CornerPlacement.cs" />
+    <Compile Include="..\..\Hardware.cs" Link="Hardware.cs" />
+    <Compile Include="..\..\BundledPresentMon.cs" Link="BundledPresentMon.cs" />
+    <Compile Include="..\..\Screenshot.cs" Link="Screenshot.cs" />
+    <Compile Include="..\..\GlobalHotkeys.cs" Link="GlobalHotkeys.cs" />
+    <EmbeddedResource Include="..\..\PresentMon-2.4.1-x64.exe" LogicalName="SimpleFPSCounter.PresentMon.exe" />
+  </ItemGroup>
+</Project>

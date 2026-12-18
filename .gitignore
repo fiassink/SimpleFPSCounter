@@ -1,0 +1,9 @@
+bin/
+obj/
+tests/bin/
+tests/obj/
+tests/ui/bin/
+tests/ui/obj/
+PresentMon*.exe
+dist/
+images/

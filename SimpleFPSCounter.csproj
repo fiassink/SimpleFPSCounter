@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests\**\*.cs" />
+    <EmbeddedResource Include="PresentMon-2.4.1-x64.exe" LogicalName="SimpleFPSCounter.PresentMon.exe" />
+    <EmbeddedResource Include="third_party\PresentMon-LICENSE.txt" LogicalName="SimpleFPSCounter.PresentMon.License" />
+    <EmbeddedResource Include="third_party\dotnet-LICENSE.txt" LogicalName="SimpleFPSCounter.Dotnet.License" />
+    <EmbeddedResource Include="third_party\dotnet-THIRD-PARTY-NOTICES.txt" LogicalName="SimpleFPSCounter.Dotnet.Notices" />
+  </ItemGroup>
+  <Target Name="VerifyPresentMon" BeforeTargets="PrepareResourceNames">
+    <Error Condition="!Exists('PresentMon-2.4.1-x64.exe')"
+           Text="PresentMon 2.4.1 x64 não encontrado. Consulte o README para obter o arquivo oficial." />
+    <GetFileHash Files="PresentMon-2.4.1-x64.exe" Algorithm="SHA256">
+      <Output TaskParameter="Items" ItemName="PresentMonHash" />
+    </GetFileHash>
+    <Error Condition="'%(PresentMonHash.FileHash)' != 'D74183E7AE630F72CD3690BE0373ECBFDC6CBB86578148AAB8FA2A7166068F34'"
+           Text="O SHA-256 do PresentMon não corresponde ao executável oficial esperado." />
+  </Target>
+</Project>
