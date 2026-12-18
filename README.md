@@ -1,5 +1,10 @@
 # Simple FPS Counter
 
+[![Versão](https://img.shields.io/github/v/release/fiassink/SimpleFPSCounter?label=release&color=brightgreen&logo=github)](https://github.com/fiassink/SimpleFPSCounter/releases/latest)
+[![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)](https://github.com/fiassink/SimpleFPSCounter#distribuição-e-execução)
+[![.NET 8](https://img.shields.io/badge/.NET-8-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![FPS: PresentMon / ETW](https://img.shields.io/badge/FPS-PresentMon%20%2F%20ETW-4cce80)](https://github.com/GameTechDev/PresentMon)
+
 Overlay para Windows 10/11 com ícone na bandeja. Em uma instalação nova aparece somente o FPS, no canto superior esquerdo do monitor principal; arraste o overlay ou use F11 para mudar sua posição, que será lembrada nas próximas execuções. Clique duas vezes no ícone ou use **Configurar** para escolher as métricas ou restaurar **Somente FPS**. Na primeira execução desta versão, a antiga configuração padrão com todas as métricas é convertida para somente FPS; seleções personalizadas são preservadas. Depois disso, suas escolhas são sempre salvas. Use **Encerrar** para sair. A configuração fica em `%LOCALAPPDATA%\SimpleFPSCounter\settings.json`. Com todas as métricas desmarcadas o overlay fica oculto até que alguma seja selecionada.
 
 ## Download
